@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Timetable with Rowspan & Colspan</title>
+
+    <style>
+        table {
+            width: 85%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            font-family: Arial;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #87CEFA;   /* Light Blue */
+        }
+        .recess {
+            background-color: #FFE4A1;   /* Light Yellow */
+            font-weight: bold;
+        }
+        .day-col {
+            background-color: #f2f2f2;   /* Light Grey */
+            font-weight: bold;
+        }
+        .sat {
+            background-color: #ffd7d7; /* Light Red for Saturday */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align:center;">Weekly Timetable </h1>
+
+    <table>
+
+        <tr>
+            <th>Day</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th colspan="2">11:00 - 12:30</th>
+            <th>12:30 - 1:00</th>
+            <th>1:00 - 2:00</th>
+        </tr>
+
+        <!-- MONDAY -->
+        <tr>
+            <td class="day-col" rowspan="2">Monday</td>
+            <td rowspan="2">Maths</td>
+            <td>DBMS</td>
+            <td colspan="2">AIML Practical</td>
+            <td rowspan="2" class="recess">Break</td>
+            <td rowspan="2">AIML</td>
+        </tr>
+
+        <tr>
+            <td>PPSC</td>
+            <td colspan="2">PPSC Practical</td> <!-- Library Removed -->
+        </tr>
+
+        <!-- TUESDAY -->
+        <tr>
+            <td class="day-col">Tuesday</td>
+            <td colspan="2">DBMS Practical</td>
+            <td>Maths</td>
+            <td>AIML</td>
+            <td class="recess">Break</td>
+            <td>Project Work</td>
+        </tr>
+
+        <!-- WEDNESDAY -->
+        <tr>
+            <td class="day-col" rowspan="2">Wednesday</td>
+            <td rowspan="2">AIML</td>
+            <td>DBMS</td>
+            <td colspan="2">Project Work</td>
+            <td rowspan="2" class="recess">Break</td>
+            <td rowspan="2">UHV</td>
+        </tr>
+
+        <tr>
+            <td>PPSC</td>
+            <td colspan="2">Class Activity</td>
+        </tr>
+
+        <!-- THURSDAY -->
+        <tr>
+            <td class="day-col">Thursday</td>
+            <td>PPSC</td>
+            <td>Maths</td>
+            <td colspan="2">DBMS Practical</td>
+            <td class="recess">Break</td>
+            <td>AIML</td>
+        </tr>
+
+        <!-- FRIDAY -->
+        <tr>
+            <td class="day-col">Friday</td>
+            <td>DBMS</td>
+            <td>AIML</td>
+            <td colspan="2">PPSC Practical</td>
+            <td class="recess">Break</td>
+            <td>Maths</td>
+        </tr>
+
+        <!-- SATURDAY -->
+        <tr>
+            <td class="sat">Saturday</td>
+            <td>-</td>
+            <td colspan="5" class="sat">IP (10:00 AM - 2:00 PM)</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
